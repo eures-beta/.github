@@ -1,6 +1,3 @@
 # Consignes pour les agents
 
-## Issues GitHub
-
-Dans l’organisation `eures-beta`, créer les issues exclusivement dans le dépôt privé `eures-beta/eures-beta-team`, quel que soit le dépôt du code concerné. Avant toute création, vérifier la destination et sa visibilité privée. Si le dépôt d’équipe est inaccessible, signaler le blocage. Cette règle s’applique aux issues et laisse les PR dans le dépôt du code concerné.
-
+Lire d’abord les [consignes communes EURES Beta](https://github.com/eures-beta/match-europe/blob/main/docs/AGENTS_COMMON.md), puis les règles propres à ce dépôt. Si le socle est inaccessible, le signaler avant d’ouvrir une issue ou une PR.
