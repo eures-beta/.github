@@ -20,7 +20,11 @@
 
 > _Pour un changement visuel (page, composant, e-mail…), montrez en priorité un avant/après avec les mêmes données et un cadrage comparable. Choisissez quelques exemples représentatifs : six images maximum au total, avant et après compris. Ajoutez une vue mobile et/ou ordinateur seulement si elle apporte une information utile._
 
-> _Présentez « Avant » puis « Après » verticalement, une image par ligne occupant toute la largeur disponible. Pas de tableau ni de colonnes côte à côte, pas de largeur HTML réduite. Recadrez les marges vides et l’interface extérieure inutiles en préservant le contexte nécessaire, les libellés et l’état comparé. Utilisez un cadrage identique avant/après. Générez une résolution suffisante pour lire le texte directement dans la description (viser au moins 1 400 pixels de large pour un écran ordinateur ; conserver la largeur native d’un vrai écran mobile). Ne grossissez pas artificiellement une petite image : régénérez-la à la source. Vérifiez la lisibilité dans la description GitHub sans devoir ouvrir un nouvel onglet._
+> _Présentez « Avant » puis « Après » verticalement, une image par ligne occupant toute la largeur disponible. Pas de tableau ni de colonnes côte à côte, pas de largeur HTML réduite._
+
+> _Avant de téléverser, ouvrez le PNG original et contrôlez ses dimensions. Sur ordinateur, la **zone utile après recadrage** doit faire au moins **1 400 px de large** : capturez un écran suffisamment large ou régénérez l’image à une densité supérieure à la source. Une vignette, une image agrandie après coup ou une page entière réduite pour tenir dans un carré ne convient pas. Sur mobile, gardez la largeur native._
+
+> _Recadrez jusqu’aux bords utiles du composant : supprimez les bandes blanches ou transparentes à gauche et à droite, ainsi que l’interface du navigateur. Gardez le contexte nécessaire et utilisez le même cadrage pour avant et après. Dans GitHub, vérifiez les deux images après envoi, notamment dans une fenêtre étroite. Le texte doit rester lisible sans ouvrir l’image. Une légende par image indique précisément le changement à observer._
 
 > _Montrez l’apparence destinée à la production avec des données fictives : le bandeau de démonstration/recette et les commandes de changement de compte fictif ne doivent pas apparaître dans les aperçus ordinaires. Conservez-les uniquement lorsque le changement présenté concerne précisément ce bandeau ou le sélecteur de comptes fictifs. Masquez-les seulement pour préparer l’aperçu (rendu local ou session de capture), sans désactiver leur affichage ni leurs protections sur la recette elle-même. Vérifiez ensuite le cadrage pour supprimer les marges qu’ils pouvaient imposer._
 
@@ -62,5 +66,6 @@
 ## :desert_island: Comment tester ?
 
 > _Les instructions pour reproduire le problème, les profils de test, le parcours spécifique à utiliser, etc. Si vous disposez d'une recette jetable, mettre l'URL pour tester dans cette partie._
+
 
 
